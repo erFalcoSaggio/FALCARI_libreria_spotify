@@ -1,0 +1,60 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-f5ebdc15457944623624.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "4.0"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "FALCARI_libreria_spotify",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "FALCARI_libreria_spotify::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-FALCARI_libreria_spotify-Debug-2b2c443e286aeca6e892.json",
+					"name" : "FALCARI_libreria_spotify",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/Users/ale/Desktop/scuola/2025:26/tpsit/FALCARI_libreria_spotify/cmake-build-debug",
+		"source" : "/Users/ale/Desktop/scuola/2025:26/tpsit/FALCARI_libreria_spotify"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 8
+	}
+}
